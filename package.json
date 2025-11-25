@@ -1,0 +1,26 @@
+{
+    "name": "rn-premium-loaders",
+    "version": "1.0.0",
+    "description": "A premium collection of elegant, modern, aesthetic loading indicators for React Native and Expo.",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "files": ["index.js","index.d.ts","src/","README.md","examples/"],
+    "keywords": [
+      "react-native",
+      "react-native-loader",
+      "premium-loader",
+      "aesthetic-loader",
+      "expo",
+      "loading-indicator",
+      "animation"
+    ],
+    "author": "LINDELWA HLAWE",
+    "license": "MIT",
+    "homepage": "https://github.com/tzitondza/rn-premium-loaders",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tzitondza/rn-premium-loaders.git"
+    },
+    "dependencies": {}
+  }
+  
