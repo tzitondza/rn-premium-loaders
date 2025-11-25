@@ -17,6 +17,6 @@ export const premiumColors = [
  */
 export const getColor = (color, darkMode = false, fallback = "#FF6FD8") => {
   if (typeof color === "string" && color.trim().length > 0) return color;
-  if (darkMode) return "#8A79FF"; // a premium dark-tone fallback
+  if (darkMode) return "#8A79FF"; // a dark-tone fallback
   return fallback;
 };
