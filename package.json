@@ -1,6 +1,6 @@
 {
     "name": "rn-premium-loaders",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "A premium collection of elegant, modern, aesthetic loading indicators for React Native and Expo.",
     "main": "index.js",
     "types": "index.d.ts",
